@@ -32,6 +32,6 @@ Mini game where the player uses his timming skills to jump planet to planet. Aft
 
 * Nebulas as view obstacle
 * Solar eruptions as Super Mario lava balls
-
+* Comets, Meteorites, Asteroids...
 
  
