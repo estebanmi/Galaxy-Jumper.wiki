@@ -13,6 +13,7 @@ Mini game where the player uses his timming skills to jump planet to planet. Aft
 * The camera always follows the player
 * You can only jump in this game (You can navigate once dead)
 * If the jump fails the player loses 1 life
+* Can jump only to the next planet
 * There is a ghost player marking the last jump in case of fail
 * Reaching a planet gives points (bonus if perfect jump)
 * Current planet has info (may be more: temp, mass, components, etc)
