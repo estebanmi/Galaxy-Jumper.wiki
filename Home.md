@@ -23,9 +23,11 @@ Mini game where the player uses his timming skills to jump planet to planet. Aft
 ### Maybe (flipadas)
 * Planet abilities when the player is in: 
     * Gives points over time (Life)
+    * Score don't decreases (Water)
     * Reduces point over time (Burn)
     * Limited time in orbyt (Burn)
     * Make your jump stronger or weaker (Gravity)
+    * Accelerates/Slows time (Close to black hole)
 
 * Nebulas as view obstacle
 * Solar eruptions as Super Mario lava balls
