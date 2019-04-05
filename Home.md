@@ -17,3 +17,18 @@ Mini game where the player uses his timming skills to jump planet to planet. Aft
 * Reaching a planet gives points (bonus if perfect jump)
 * Current planet has info (may be more: temp, mass, components, etc)
 * May be random generated galaxies (levels) to get infinite replayability
+
+***
+
+### Maybe (flipadas)
+* Planet abilities when the player is in: 
+    * Gives points over time (Life)
+    * Reduces point over time (Burn)
+    * Limited time in orbyt (Burn)
+    * Make your jump stronger or weaker (Gravity)
+
+* Nebulas as view obstacle
+* Solar eruptions as Super Mario lava balls
+
+
+ 
