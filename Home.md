@@ -14,6 +14,6 @@ Mini game where the player uses his timming skills to jump planet to planet. Aft
 * You can only jump in this game (You can navigate once dead)
 * If the jump fails the player loses 1 life
 * There is a ghost player marking the last jump in case of fail
-* Reaching a planet gives points (+ bonus if perfect jump)
+* Reaching a planet gives points (bonus if perfect jump)
 * Current planet has info (may be more: temp, mass, components, etc)
 * May be random generated galaxies (levels) to get infinite replayability
